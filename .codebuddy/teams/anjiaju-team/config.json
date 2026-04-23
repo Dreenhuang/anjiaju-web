@@ -1,0 +1,48 @@
+{
+  "name": "anjiaju-team",
+  "leadAgentId": "f631dbdf685c48a9827f59f3c1faf020",
+  "workspacePath": "c:/Users/Administrator/Documents/anjiaju-web",
+  "createdAt": "2026-04-23T06:13:15.183Z",
+  "options": {
+    "workspacePath": "c:/Users/Administrator/Documents/anjiaju-web",
+    "isAutoTeam": false
+  },
+  "members": [
+    {
+      "memberId": "team-lead@anjiaju-team",
+      "name": "team-lead",
+      "role": "Team Lead - coordinates the team and interacts with the user"
+    },
+    {
+      "memberId": "产品经理@anjiaju-team",
+      "name": "产品经理",
+      "role": "产品经理 - 需求分析与规划"
+    },
+    {
+      "memberId": "frontend-dev@anjiaju-team",
+      "name": "frontend-dev",
+      "role": "前端开发 - 官网前端架构"
+    },
+    {
+      "memberId": "backend-dev@anjiaju-team",
+      "name": "backend-dev",
+      "role": "后端开发 - API服务搭建"
+    },
+    {
+      "memberId": "admin-dev@anjiaju-team",
+      "name": "admin-dev",
+      "role": "后台开发 - 管理系统前端"
+    },
+    {
+      "memberId": "QA测试@anjiaju-team",
+      "name": "QA测试",
+      "role": "测试工程师 - 质量保证"
+    },
+    {
+      "memberId": "BugFixer@anjiaju-team",
+      "name": "BugFixer",
+      "role": "Bug修复工程师"
+    }
+  ],
+  "isAutoTeam": false
+}
