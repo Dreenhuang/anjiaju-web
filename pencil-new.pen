@@ -1,0 +1,3895 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "aE5sO",
+      "x": 0,
+      "y": 0,
+      "name": "Homepage",
+      "width": 1440,
+      "height": 6000,
+      "children": [
+        {
+          "type": "frame",
+          "id": "RB5gz",
+          "name": "HeroSection",
+          "width": 1440,
+          "height": 600,
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "XOAWU",
+              "name": "HeroBg",
+              "fill": "#FFFEF9",
+              "width": "fill_container",
+              "height": "fill_container"
+            },
+            {
+              "type": "text",
+              "id": "ZxlcC",
+              "name": "HeroTitle",
+              "fill": "#3D3D3D",
+              "content": "高端全屋定制",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 56,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "3Sj6f",
+              "name": "HeroSubtitle",
+              "fill": "#6B5B4F",
+              "content": "芯无醛·材健康·佛山源头工厂",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "qEICR",
+              "name": "HeroDesc",
+              "fill": "#8B7B6B",
+              "content": "专注高端轻奢家居定制，为您打造健康舒适的家居环境",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "YfMkz",
+              "name": "HeroBtns",
+              "width": "fit_content(0)",
+              "height": "fit_content(0)",
+              "gap": 20
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 4,
+              "id": "bvuzk",
+              "name": "BtnPrimary",
+              "fill": "#D4A574",
+              "width": 180,
+              "height": 50
+            },
+            {
+              "type": "text",
+              "id": "x3hgo",
+              "name": "BtnPrimaryText",
+              "fill": "#FFFFFF",
+              "content": "预约咨询",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 4,
+              "id": "Pfp9H",
+              "name": "BtnSecondary",
+              "fill": "#00000000",
+              "width": 180,
+              "height": 50,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#D4A574"
+              }
+            },
+            {
+              "type": "text",
+              "id": "xkrEM",
+              "name": "BtnSecondaryText",
+              "fill": "#000000",
+              "content": "查看案例",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ALbGH",
+          "name": "BrandSection",
+          "width": 1440,
+          "height": 500,
+          "layout": "vertical",
+          "gap": 30,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "vLv9U",
+          "name": "SectionTitle",
+          "fill": "#000000",
+          "content": "品牌理念 BRAND PHILOSOPHY",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "T2Tsw",
+          "name": "TitleLine",
+          "fill": "#000000",
+          "width": 80,
+          "height": 3
+        },
+        {
+          "type": "text",
+          "id": "rh5GG",
+          "name": "SectionDesc",
+          "fill": "#000000",
+          "textGrowth": "fixed-width",
+          "width": 600,
+          "content": "以匠心筑梦，为每一个家庭打造健康、舒适、高品质的家居生活",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "hjIte",
+          "name": "BrandGrid",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 60
+        },
+        {
+          "type": "frame",
+          "id": "Ygqtn",
+          "name": "BrandCard1",
+          "width": 300,
+          "height": 200,
+          "layout": "vertical",
+          "gap": 20,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 40,
+          "id": "zuoQb",
+          "name": "Card1Icon",
+          "fill": "#000000",
+          "width": 80,
+          "height": 80
+        },
+        {
+          "type": "text",
+          "id": "RgKOt",
+          "name": "Card1Title",
+          "fill": "#000000",
+          "content": "芯无醛",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 20,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "z9xk8",
+          "name": "Card1Desc",
+          "fill": "#000000",
+          "textGrowth": "fixed-width",
+          "width": 260,
+          "content": "采用环保材料，从源头拒绝甲醛危害",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "vY24g",
+          "name": "BrandCard2",
+          "width": 300,
+          "height": 200,
+          "layout": "vertical",
+          "gap": 20,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 40,
+          "id": "WzYfK",
+          "name": "Card2Icon",
+          "fill": "#000000",
+          "width": 80,
+          "height": 80
+        },
+        {
+          "type": "text",
+          "id": "sGBgT",
+          "name": "Card2Title",
+          "fill": "#000000",
+          "content": "材健康",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 20,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "FPp9h",
+          "name": "Card2Desc",
+          "fill": "#000000",
+          "textGrowth": "fixed-width",
+          "width": 260,
+          "content": "精选天然木材，匠心工艺品质保障",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "z9Fp3",
+          "name": "BrandCard3",
+          "width": 300,
+          "height": 200,
+          "layout": "vertical",
+          "gap": 20,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 40,
+          "id": "e8NZn",
+          "name": "Card3Icon",
+          "fill": "#000000",
+          "width": 80,
+          "height": 80
+        },
+        {
+          "type": "text",
+          "id": "zc00v",
+          "name": "Card3Title",
+          "fill": "#000000",
+          "content": "佛山质造",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 20,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "lmQYJ",
+          "name": "Card3Desc",
+          "fill": "#000000",
+          "textGrowth": "fixed-width",
+          "width": 260,
+          "content": "佛山源头工厂，品质全程可追溯",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "qwlxP",
+          "name": "ProductsSection",
+          "width": 1440,
+          "height": 600,
+          "fill": "#000000",
+          "layout": "vertical",
+          "gap": 40,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "pu2NY",
+          "name": "SectionTitle",
+          "fill": "#000000",
+          "content": "定制系列 CUSTOMIZATION SERIES",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "5Wv1D",
+          "name": "TitleLine",
+          "fill": "#000000",
+          "width": 80,
+          "height": 3
+        },
+        {
+          "type": "frame",
+          "id": "w2o5P",
+          "name": "ProductsGrid",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 30
+        },
+        {
+          "type": "frame",
+          "id": "0jz2n",
+          "name": "Product1",
+          "width": 340,
+          "height": 380,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "yn3P3",
+          "name": "Product1Img",
+          "fill": "#000000",
+          "width": 340,
+          "height": 260
+        },
+        {
+          "type": "text",
+          "id": "DoPTx",
+          "name": "Product1Title",
+          "fill": "#000000",
+          "content": "客厅定制",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "foA1o",
+          "name": "Product1Desc",
+          "fill": "#000000",
+          "content": "奢雅客厅定制系列",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "Le5TN",
+          "name": "Product2",
+          "width": 340,
+          "height": 380,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "Q11DX",
+          "name": "Product2Img",
+          "fill": "#000000",
+          "width": 340,
+          "height": 260
+        },
+        {
+          "type": "text",
+          "id": "K8qiI",
+          "name": "Product2Title",
+          "fill": "#000000",
+          "content": "卧室定制",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "ZhFCr",
+          "name": "Product2Desc",
+          "fill": "#000000",
+          "content": "静谧卧室定制系列",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "XYE98",
+          "name": "Product3",
+          "width": 340,
+          "height": 380,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "nwpxD",
+          "name": "Product3Img",
+          "fill": "#000000",
+          "width": 340,
+          "height": 260
+        },
+        {
+          "type": "text",
+          "id": "SjaWV",
+          "name": "Product3Title",
+          "fill": "#000000",
+          "content": "餐厅定制",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "6pyFi",
+          "name": "Product3Desc",
+          "fill": "#000000",
+          "content": "温馨餐厅定制系列",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "vidZx",
+          "name": "Product4",
+          "width": 340,
+          "height": 380,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "qFi16",
+          "name": "Product4Img",
+          "fill": "#000000",
+          "width": 340,
+          "height": 260
+        },
+        {
+          "type": "text",
+          "id": "u7YUx",
+          "name": "Product4Title",
+          "fill": "#000000",
+          "content": "书房定制",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "lJscu",
+          "name": "Product4Desc",
+          "fill": "#000000",
+          "content": "雅致书房定制系列",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "jlMH5",
+          "name": "AdvantagesSection",
+          "width": 1440,
+          "height": 500,
+          "layout": "vertical",
+          "gap": 40,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "fGmuj",
+          "name": "SectionTitle",
+          "fill": "#000000",
+          "content": "核心优势 CORE ADVANTAGES",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "4tl5k",
+          "name": "TitleLine",
+          "fill": "#000000",
+          "width": 80,
+          "height": 3
+        },
+        {
+          "type": "frame",
+          "id": "KLo6N",
+          "name": "AdvGrid",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 80
+        },
+        {
+          "type": "frame",
+          "id": "7Sfui",
+          "name": "Adv1",
+          "width": 200,
+          "height": 180,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 32,
+          "id": "Ke1ML",
+          "name": "Adv1Icon",
+          "fill": "#000000",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "type": "text",
+          "id": "3ztr0",
+          "name": "Adv1Title",
+          "fill": "#000000",
+          "content": "源头工厂",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "0vtJw",
+          "name": "Adv1Desc",
+          "fill": "#000000",
+          "content": "佛山自有工厂，品质保障",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "FgH86",
+          "name": "Adv2",
+          "width": 200,
+          "height": 180,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 32,
+          "id": "cADwW",
+          "name": "Adv2Icon",
+          "fill": "#000000",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "type": "text",
+          "id": "YVjPg",
+          "name": "Adv2Title",
+          "fill": "#000000",
+          "content": "环保材料",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "4xJ1w",
+          "name": "Adv2Desc",
+          "fill": "#000000",
+          "content": "ENF级环保板材，零甲醛",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "YnLji",
+          "name": "Adv3",
+          "width": 200,
+          "height": 180,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 32,
+          "id": "2jA14",
+          "name": "Adv3Icon",
+          "fill": "#000000",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "type": "text",
+          "id": "nZeKT",
+          "name": "Adv3Title",
+          "fill": "#000000",
+          "content": "专业设计",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "zWTH9",
+          "name": "Adv3Desc",
+          "fill": "#000000",
+          "content": "资深设计团队，量身定制",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "nZe7v",
+          "name": "Adv4",
+          "width": 200,
+          "height": 180,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 32,
+          "id": "mgOt4",
+          "name": "Adv4Icon",
+          "fill": "#000000",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "type": "text",
+          "id": "nJch9",
+          "name": "Adv4Title",
+          "fill": "#000000",
+          "content": "贴心服务",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "v34j5",
+          "name": "Adv4Desc",
+          "fill": "#000000",
+          "content": "一站式服务，无忧售后",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "2VfEp",
+          "name": "CasesSection",
+          "width": 1440,
+          "height": 550,
+          "fill": "#000000",
+          "layout": "vertical",
+          "gap": 40,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "WXRaK",
+          "name": "SectionTitle",
+          "fill": "#000000",
+          "content": "案例预览 CASE PREVIEW",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "pDjJq",
+          "name": "TitleLine",
+          "fill": "#000000",
+          "width": 80,
+          "height": 3
+        },
+        {
+          "type": "frame",
+          "id": "PnKNi",
+          "name": "CasesGrid",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 24
+        },
+        {
+          "type": "frame",
+          "id": "lpoe3",
+          "name": "Case1",
+          "width": 440,
+          "height": 320,
+          "layout": "vertical"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "tnfY4",
+          "name": "Case1Img",
+          "fill": "#000000",
+          "width": 440,
+          "height": 260
+        },
+        {
+          "type": "text",
+          "id": "3PypA",
+          "name": "Case1Title",
+          "fill": "#000000",
+          "content": "现代简约风格 | 140㎡",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "500"
+        },
+        {
+          "type": "text",
+          "id": "EbkQ1",
+          "name": "Case1Loc",
+          "fill": "#000000",
+          "content": "佛山市南海区雅居乐花园",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "0eAWL",
+          "name": "Case2",
+          "width": 440,
+          "height": 320,
+          "layout": "vertical"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "UpFE3",
+          "name": "Case2Img",
+          "fill": "#000000",
+          "width": 440,
+          "height": 260
+        },
+        {
+          "type": "text",
+          "id": "Ho0Ds",
+          "name": "Case2Title",
+          "fill": "#000000",
+          "content": "轻奢欧式风格 | 200㎡",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "500"
+        },
+        {
+          "type": "text",
+          "id": "biyeF",
+          "name": "Case2Loc",
+          "fill": "#000000",
+          "content": "广州市天河区珠江新城",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "cvagp",
+          "name": "Case3",
+          "width": 440,
+          "height": 320,
+          "layout": "vertical"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "UVYIh",
+          "name": "Case3Img",
+          "fill": "#000000",
+          "width": 440,
+          "height": 260
+        },
+        {
+          "type": "text",
+          "id": "wkOw9",
+          "name": "Case3Title",
+          "fill": "#000000",
+          "content": "新中式风格 | 180㎡",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "500"
+        },
+        {
+          "type": "text",
+          "id": "BAvIV",
+          "name": "Case3Loc",
+          "fill": "#000000",
+          "content": "深圳市南山区华侨城",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "jSFd6",
+          "name": "ViewMoreBtn",
+          "fill": "#000000",
+          "width": 200,
+          "height": 48
+        },
+        {
+          "type": "text",
+          "id": "X8K3O",
+          "name": "ViewMoreText",
+          "fill": "#FFFFFF",
+          "content": "查看更多案例 VIEW MORE",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "nD0cb",
+          "name": "ContactSection",
+          "width": 1440,
+          "height": 400,
+          "layout": "vertical",
+          "gap": 30,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "azjW9",
+          "name": "ContactTitle",
+          "fill": "#000000",
+          "content": "开启您的定制之旅",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 36,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "Okc26",
+          "name": "ContactSubtitle",
+          "fill": "#000000",
+          "content": "专业设计师免费咨询，为您量身定制理想家居",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "yfjN7",
+          "name": "ContactBtns",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 20
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "zeCtN",
+          "name": "ContactBtn1",
+          "fill": "#000000",
+          "width": 200,
+          "height": 50
+        },
+        {
+          "type": "text",
+          "id": "bO6PL",
+          "name": "ContactBtn1Text",
+          "fill": "#FFFFFF",
+          "content": "立即预约",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "riqej",
+          "name": "ContactBtn2",
+          "fill": "#00000000",
+          "width": 200,
+          "height": 50,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#000000"
+          }
+        },
+        {
+          "type": "text",
+          "id": "qHcsJ",
+          "name": "ContactBtn2Text",
+          "fill": "#000000",
+          "content": "电话咨询",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "zTDEP",
+          "name": "ContactPhone",
+          "fill": "#000000",
+          "content": "全国服务热线：400-888-8888",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "hBDAu",
+          "name": "HomeFooter",
+          "width": 1440,
+          "height": 400,
+          "layout": "vertical"
+        },
+        {
+          "type": "rectangle",
+          "id": "U6ruY",
+          "name": "FooterBg",
+          "fill": "#000000",
+          "width": "fill_container",
+          "height": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "0bfY3",
+          "name": "FooterContent",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 80,
+          "padding": [
+            60,
+            80
+          ],
+          "justifyContent": "space_between"
+        },
+        {
+          "type": "frame",
+          "id": "Shj5a",
+          "name": "FooterCol1",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 24
+        },
+        {
+          "type": "text",
+          "id": "dKIqd",
+          "name": "FooterLogo",
+          "fill": "#FFFFFF",
+          "content": "安嘉居 ANJIAJU",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "vbmTS",
+          "name": "FooterSlogan",
+          "fill": "#CCCCCC",
+          "content": "芯无醛·材健康·佛山源头工厂高端全屋定制",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "W5TDv",
+          "name": "FooterDesc",
+          "fill": "#AAAAAA",
+          "textGrowth": "fixed-width",
+          "width": 280,
+          "content": "专注高端家居定制，为您打造健康舒适的家居环境",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "ANbhV",
+          "name": "FooterCol2",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 20
+        },
+        {
+          "type": "text",
+          "id": "7z1vd",
+          "name": "FooterTitle2",
+          "fill": "#FFFFFF",
+          "content": "快速链接 QUICK LINKS",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "r0q8I",
+          "name": "FooterLink2-1",
+          "fill": "#BBBBBB",
+          "content": "关于我们 About",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "CwXpc",
+          "name": "FooterLink2-2",
+          "fill": "#BBBBBB",
+          "content": "全屋定制 Customization",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "MiB4Z",
+          "name": "FooterLink2-3",
+          "fill": "#BBBBBB",
+          "content": "案例展示 Cases",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "JAYzk",
+          "name": "FooterLink2-4",
+          "fill": "#BBBBBB",
+          "content": "新闻动态 News",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "oSnxi",
+          "name": "FooterCol3",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 20
+        },
+        {
+          "type": "text",
+          "id": "TCQrX",
+          "name": "FooterTitle3",
+          "fill": "#FFFFFF",
+          "content": "联系方式 CONTACT",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "Fj5yB",
+          "name": "FooterContact1",
+          "fill": "#BBBBBB",
+          "content": "电话：400-888-8888",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "M8F9j",
+          "name": "FooterContact2",
+          "fill": "#BBBBBB",
+          "content": "邮箱：info@anjiaju.com",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "RVqNT",
+          "name": "FooterContact3",
+          "fill": "#BBBBBB",
+          "content": "地址：广东省佛山市南海区",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "3BBVj",
+          "name": "FooterBottom",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 20,
+          "padding": [
+            20,
+            80
+          ],
+          "justifyContent": "center"
+        },
+        {
+          "type": "text",
+          "id": "t4BUG",
+          "name": "Copyright",
+          "fill": "#888888",
+          "content": "© 2024 佛山市安嘉居家具有限公司 版权所有",
+          "fontFamily": "Inter",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "HINCn",
+      "x": 0,
+      "y": 0,
+      "name": "About",
+      "width": 1440,
+      "height": 4000,
+      "children": [
+        {
+          "type": "frame",
+          "id": "8nXki",
+          "name": "AboutHero",
+          "width": 1440,
+          "height": 450,
+          "layout": "vertical",
+          "gap": 20,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "id": "JtLZQ",
+          "name": "AboutHeroBg",
+          "fill": "#000000",
+          "width": "fill_container",
+          "height": "fill_container"
+        },
+        {
+          "type": "text",
+          "id": "Rqjde",
+          "name": "AboutTitle",
+          "fill": "#000000",
+          "content": "关于安嘉居",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 48,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "YVYVh",
+          "name": "AboutSubtitle",
+          "fill": "#000000",
+          "content": "ABOUT ANJIAJU",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "8CNQA",
+          "name": "AboutIntro",
+          "width": 1440,
+          "height": 400,
+          "layout": "vertical",
+          "gap": 30,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "qk0YJ",
+          "name": "IntroTitle",
+          "fill": "#000000",
+          "content": "企业简介 COMPANY PROFILE",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "kzTgd",
+          "name": "TitleLine",
+          "fill": "#000000",
+          "width": 80,
+          "height": 3
+        },
+        {
+          "type": "text",
+          "id": "wPy8F",
+          "name": "IntroText",
+          "fill": "#000000",
+          "textGrowth": "fixed-width",
+          "width": 800,
+          "content": "佛山市安嘉居家具有限公司是一家专业从事高端全屋定制的家具企业，总部位于中国家具制造重镇——佛山。我们拥有多年的家具制造经验和专业的设计团队，致力于为客户提供高品质、环保、舒适的家居产品。",
+          "lineHeight": 1.8,
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "2X5X1",
+          "name": "IntroTextEn",
+          "fill": "#000000",
+          "textGrowth": "fixed-width",
+          "width": 800,
+          "content": "Foshan Anjiaju Furniture Co., Ltd. is a professional high-end whole-house customization furniture enterprise headquartered in Foshan, China's furniture manufacturing hub. With years of experience and a professional design team, we are committed to providing customers with high-quality, eco-friendly, and comfortable home products.",
+          "lineHeight": 1.6,
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "XNC3V",
+          "name": "AboutHistory",
+          "width": 1440,
+          "height": 350,
+          "fill": "#000000",
+          "layout": "vertical",
+          "gap": 30,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "gwdlS",
+          "name": "HistoryTitle",
+          "fill": "#000000",
+          "content": "发展历程 COMPANY HISTORY",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "CujT7",
+          "name": "TitleLine",
+          "fill": "#000000",
+          "width": 80,
+          "height": 3
+        },
+        {
+          "type": "frame",
+          "id": "5qzn3",
+          "name": "Timeline",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 100
+        },
+        {
+          "type": "frame",
+          "id": "eIw4x",
+          "name": "Timeline1",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 10,
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "vLun2",
+          "name": "Year1",
+          "fill": "#000000",
+          "content": "2010",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "Qa0cB",
+          "name": "Year1Desc",
+          "fill": "#000000",
+          "content": "公司成立",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "9qy8n",
+          "name": "Year1Detail",
+          "fill": "#000000",
+          "content": "佛山家具制造基地",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "TnEV1",
+          "name": "Timeline2",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 10,
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "15Fv3",
+          "name": "Year2",
+          "fill": "#000000",
+          "content": "2015",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "S2YX7",
+          "name": "Year2Desc",
+          "fill": "#000000",
+          "content": "扩大生产",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "Skbem",
+          "name": "Year2Detail",
+          "fill": "#000000",
+          "content": "引入先进设备",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "EGOpt",
+          "name": "Timeline3",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 10,
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "z1xTd",
+          "name": "Year3",
+          "fill": "#000000",
+          "content": "2020",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "nz77H",
+          "name": "Year3Desc",
+          "fill": "#000000",
+          "content": "品牌升级",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "JmlV6",
+          "name": "Year3Detail",
+          "fill": "#000000",
+          "content": "高端全屋定制",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "TrTkB",
+          "name": "Timeline4",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 10,
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "OIql0",
+          "name": "Year4",
+          "fill": "#000000",
+          "content": "2024",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "XNtQW",
+          "name": "Year4Desc",
+          "fill": "#000000",
+          "content": "持续创新",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "CZaHz",
+          "name": "Year4Detail",
+          "fill": "#000000",
+          "content": "智能制造升级",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "96EY0",
+          "name": "AboutCulture",
+          "width": 1440,
+          "height": 400,
+          "layout": "vertical",
+          "gap": 30,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "NaTei",
+          "name": "CultureTitle",
+          "fill": "#000000",
+          "content": "企业文化 COMPANY CULTURE",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "Wdtgg",
+          "name": "TitleLine",
+          "fill": "#000000",
+          "width": 80,
+          "height": 3
+        },
+        {
+          "type": "frame",
+          "id": "EyEaP",
+          "name": "CultureGrid",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 60
+        },
+        {
+          "type": "frame",
+          "id": "dcS2d",
+          "name": "Culture1",
+          "width": 280,
+          "height": 200,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 40,
+          "id": "vAMI2",
+          "name": "Culture1Icon",
+          "fill": "#000000",
+          "width": 80,
+          "height": 80
+        },
+        {
+          "type": "text",
+          "id": "TYj8n",
+          "name": "Culture1Title",
+          "fill": "#000000",
+          "content": "匠心精神",
+          "fontFamily": "Inter",
+          "fontSize": 20,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "lxsTZ",
+          "name": "Culture1Desc",
+          "fill": "#000000",
+          "content": "精益求精，追求极致品质",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "6Y6R2",
+          "name": "Culture2",
+          "width": 280,
+          "height": 200,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 40,
+          "id": "3g7rQ",
+          "name": "Culture2Icon",
+          "fill": "#000000",
+          "width": 80,
+          "height": 80
+        },
+        {
+          "type": "text",
+          "id": "4IEik",
+          "name": "Culture2Title",
+          "fill": "#000000",
+          "content": "环保理念",
+          "fontFamily": "Inter",
+          "fontSize": 20,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "yV0m3",
+          "name": "Culture2Desc",
+          "fill": "#000000",
+          "content": "健康环保，客户至上",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "1NQ5W",
+          "name": "Culture3",
+          "width": 280,
+          "height": 200,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 40,
+          "id": "DtHjg",
+          "name": "Culture3Icon",
+          "fill": "#000000",
+          "width": 80,
+          "height": 80
+        },
+        {
+          "type": "text",
+          "id": "ypTG5",
+          "name": "Culture3Title",
+          "fill": "#000000",
+          "content": "创新设计",
+          "fontFamily": "Inter",
+          "fontSize": 20,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "smIC0",
+          "name": "Culture3Desc",
+          "fill": "#000000",
+          "content": "原创设计，个性化定制",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rApjh",
+      "x": 0,
+      "y": 0,
+      "name": "Factory",
+      "width": 1440,
+      "height": 5000,
+      "children": [
+        {
+          "type": "frame",
+          "id": "LdYQU",
+          "name": "FactoryHero",
+          "width": 1440,
+          "height": 450,
+          "layout": "vertical",
+          "gap": 20,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "id": "7oBMi",
+          "name": "FactoryHeroBg",
+          "fill": "#000000",
+          "width": "fill_container",
+          "height": "fill_container"
+        },
+        {
+          "type": "text",
+          "id": "FKuFH",
+          "name": "FactoryTitle",
+          "fill": "#000000",
+          "content": "佛山工厂",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 48,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "ZHCpr",
+          "name": "FactorySubtitle",
+          "fill": "#000000",
+          "content": "FOSHAN FACTORY",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "laGiV",
+          "name": "FactoryIntro",
+          "width": 1440,
+          "height": 400,
+          "layout": "vertical",
+          "gap": 30,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "p8BNo",
+          "name": "IntroTitle",
+          "fill": "#000000",
+          "content": "全屋定制中心 WHOLE HOUSE CUSTOMIZATION",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "c4ZVm",
+          "name": "TitleLine",
+          "fill": "#000000",
+          "width": 80,
+          "height": 3
+        },
+        {
+          "type": "text",
+          "id": "Kn6tC",
+          "name": "IntroText",
+          "fill": "#000000",
+          "textGrowth": "fixed-width",
+          "width": 800,
+          "content": "我们拥有占地20000平方米的现代化生产基地，引进了德国、意大利等国家的先进生产设备，年产能超过5000套高端全屋定制产品。从原材料采购到成品交付，每个环节都严格把控，确保产品品质。",
+          "lineHeight": 1.8,
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "5u1Jl",
+          "name": "ProcessSection",
+          "width": 1440,
+          "height": 350,
+          "fill": "#000000",
+          "layout": "vertical",
+          "gap": 30,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "cVoDQ",
+          "name": "ProcessTitle",
+          "fill": "#000000",
+          "content": "定制流程 CUSTOMIZATION PROCESS",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "RCsP4",
+          "name": "TitleLine",
+          "fill": "#000000",
+          "width": 80,
+          "height": 3
+        },
+        {
+          "type": "frame",
+          "id": "3wJiE",
+          "name": "ProcessFlow",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 40
+        },
+        {
+          "type": "frame",
+          "id": "qkx3N",
+          "name": "Process1",
+          "width": 180,
+          "height": 160,
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 30,
+          "id": "mBK52",
+          "name": "Process1Icon",
+          "fill": "#000000",
+          "width": 60,
+          "height": 60
+        },
+        {
+          "type": "text",
+          "id": "Xt1nl",
+          "name": "Process1Step",
+          "fill": "#FFFFFF",
+          "content": "01",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "66ltg",
+          "name": "Process1Title",
+          "fill": "#000000",
+          "content": "预约咨询",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "bKfRl",
+          "name": "Process1Desc",
+          "fill": "#000000",
+          "content": "专业设计师对接",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "ZfTH4",
+          "name": "Process2",
+          "width": 180,
+          "height": 160,
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 30,
+          "id": "0IYgY",
+          "name": "Process2Icon",
+          "fill": "#000000",
+          "width": 60,
+          "height": 60
+        },
+        {
+          "type": "text",
+          "id": "xH71e",
+          "name": "Process2Step",
+          "fill": "#FFFFFF",
+          "content": "02",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "ZHIsy",
+          "name": "Process2Title",
+          "fill": "#000000",
+          "content": "上门量房",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "2gEp9",
+          "name": "Process2Desc",
+          "fill": "#000000",
+          "content": "精准尺寸测量",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "y00F5",
+          "name": "Process3",
+          "width": 180,
+          "height": 160,
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 30,
+          "id": "9s8ES",
+          "name": "Process3Icon",
+          "fill": "#000000",
+          "width": 60,
+          "height": 60
+        },
+        {
+          "type": "text",
+          "id": "vzEJF",
+          "name": "Process3Step",
+          "fill": "#FFFFFF",
+          "content": "03",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "F6YIQ",
+          "name": "Process3Title",
+          "fill": "#000000",
+          "content": "方案设计",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "tSFpF",
+          "name": "Process3Desc",
+          "fill": "#000000",
+          "content": "3D效果图预览",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "vEKAK",
+          "name": "Process4",
+          "width": 180,
+          "height": 160,
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 30,
+          "id": "DHMsP",
+          "name": "Process4Icon",
+          "fill": "#000000",
+          "width": 60,
+          "height": 60
+        },
+        {
+          "type": "text",
+          "id": "5zFAq",
+          "name": "Process4Step",
+          "fill": "#FFFFFF",
+          "content": "04",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "yeNNn",
+          "name": "Process4Title",
+          "fill": "#000000",
+          "content": "生产制造",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "oh3cv",
+          "name": "Process4Desc",
+          "fill": "#000000",
+          "content": "透明生产过程",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "AnzO7",
+          "name": "Process5",
+          "width": 180,
+          "height": 160,
+          "layout": "vertical",
+          "gap": 12,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 30,
+          "id": "xpBfU",
+          "name": "Process5Icon",
+          "fill": "#000000",
+          "width": 60,
+          "height": 60
+        },
+        {
+          "type": "text",
+          "id": "pfBZH",
+          "name": "Process5Step",
+          "fill": "#FFFFFF",
+          "content": "05",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "imVKl",
+          "name": "Process5Title",
+          "fill": "#000000",
+          "content": "送货安装",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "2uLx5",
+          "name": "Process5Desc",
+          "fill": "#000000",
+          "content": "专业团队服务",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "Trtg2",
+          "name": "MaterialsSection",
+          "width": 1440,
+          "height": 400,
+          "layout": "vertical",
+          "gap": 30,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "CMWVa",
+          "name": "MaterialsTitle",
+          "fill": "#000000",
+          "content": "环保材料 ENVIRONMENTAL MATERIALS",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "id": "9D6cT",
+          "name": "TitleLine",
+          "fill": "#000000",
+          "width": 80,
+          "height": 3
+        },
+        {
+          "type": "frame",
+          "id": "lLOWO",
+          "name": "MaterialsGrid",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 40
+        },
+        {
+          "type": "frame",
+          "id": "pDXjJ",
+          "name": "Material1",
+          "width": 280,
+          "height": 220,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "sFsx5",
+          "name": "Mat1Img",
+          "fill": "#000000",
+          "width": 280,
+          "height": 140
+        },
+        {
+          "type": "text",
+          "id": "fc8QB",
+          "name": "Mat1Title",
+          "fill": "#000000",
+          "content": "ENF级环保板材",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "ipm81",
+          "name": "Mat1Desc",
+          "fill": "#000000",
+          "content": "零甲醛，健康环保",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "CKV8p",
+          "name": "Material2",
+          "width": 280,
+          "height": 220,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "7DDSu",
+          "name": "Mat2Img",
+          "fill": "#000000",
+          "width": 280,
+          "height": 140
+        },
+        {
+          "type": "text",
+          "id": "XNbTc",
+          "name": "Mat2Title",
+          "fill": "#000000",
+          "content": "天然实木贴面",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "EYTOg",
+          "name": "Mat2Desc",
+          "fill": "#000000",
+          "content": "天然纹理，质感出众",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "RPQY9",
+          "name": "Material3",
+          "width": 280,
+          "height": 220,
+          "layout": "vertical",
+          "gap": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "083U8",
+          "name": "Mat3Img",
+          "fill": "#000000",
+          "width": 280,
+          "height": 140
+        },
+        {
+          "type": "text",
+          "id": "QCRWX",
+          "name": "Mat3Title",
+          "fill": "#000000",
+          "content": "高端五金配件",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "VMEyW",
+          "name": "Mat3Desc",
+          "fill": "#000000",
+          "content": "经久耐用，品质保障",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "r1n4J",
+      "x": 0,
+      "y": 0,
+      "name": "Cases",
+      "width": 1440,
+      "height": 4000,
+      "children": [
+        {
+          "type": "frame",
+          "id": "6Dzsa",
+          "name": "CasesHero",
+          "width": 1440,
+          "height": 450,
+          "layout": "vertical",
+          "gap": 20,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "id": "xC79w",
+          "name": "CasesHeroBg",
+          "fill": "#000000",
+          "width": "fill_container",
+          "height": "fill_container"
+        },
+        {
+          "type": "text",
+          "id": "0y2u5",
+          "name": "CasesTitle",
+          "fill": "#000000",
+          "content": "实景案例",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 48,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "LqxhB",
+          "name": "CasesSubtitle",
+          "fill": "#000000",
+          "content": "REAL CASE STUDIES",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "QnfTW",
+          "name": "CasesFilter",
+          "width": 1440,
+          "height": 80,
+          "gap": 20,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "8HyH5",
+          "name": "FilterTitle",
+          "fill": "#000000",
+          "content": "风格筛选:",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "63skf",
+          "name": "Filter1",
+          "fill": "#000000",
+          "width": 100,
+          "height": 40
+        },
+        {
+          "type": "text",
+          "id": "OQW3k",
+          "name": "Filter1Text",
+          "fill": "#FFFFFF",
+          "content": "全部 ALL",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "d4rzi",
+          "name": "Filter2",
+          "fill": "#00000000",
+          "width": 120,
+          "height": 40,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#000000"
+          }
+        },
+        {
+          "type": "text",
+          "id": "zKqU0",
+          "name": "Filter2Text",
+          "fill": "#000000",
+          "content": "现代简约 MODERN",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "kVyeE",
+          "name": "Filter3",
+          "fill": "#00000000",
+          "width": 120,
+          "height": 40,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#000000"
+          }
+        },
+        {
+          "type": "text",
+          "id": "uozEw",
+          "name": "Filter3Text",
+          "fill": "#000000",
+          "content": "轻奢欧式 LUXURY",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "07v16",
+          "name": "Filter4",
+          "fill": "#00000000",
+          "width": 120,
+          "height": 40,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#000000"
+          }
+        },
+        {
+          "type": "text",
+          "id": "gnyfe",
+          "name": "Filter4Text",
+          "fill": "#000000",
+          "content": "新中式 CHINESE",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "OmDmY",
+          "name": "CasesGrid",
+          "width": 1440,
+          "height": 800,
+          "gap": 24
+        },
+        {
+          "type": "frame",
+          "id": "OB7xj",
+          "name": "CaseCol1",
+          "width": 440,
+          "height": 600,
+          "layout": "vertical",
+          "gap": 20
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "SiSFP",
+          "name": "Case1Img",
+          "fill": "#000000",
+          "width": 440,
+          "height": 350
+        },
+        {
+          "type": "text",
+          "id": "mz4Bo",
+          "name": "Case1Title",
+          "fill": "#000000",
+          "content": "现代简约风格 | 140㎡",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "ikoR0",
+          "name": "Case1Loc",
+          "fill": "#000000",
+          "content": "佛山市南海区雅居乐花园",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "EG7yn",
+          "name": "Case2Img",
+          "fill": "#000000",
+          "width": 440,
+          "height": 230
+        },
+        {
+          "type": "text",
+          "id": "vmJj0",
+          "name": "Case2Title",
+          "fill": "#000000",
+          "content": "轻奢风格 | 200㎡",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "WNtgv",
+          "name": "CaseCol2",
+          "width": 440,
+          "height": 600,
+          "layout": "vertical",
+          "gap": 20
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "YQYHv",
+          "name": "Case3Img",
+          "fill": "#000000",
+          "width": 440,
+          "height": 230
+        },
+        {
+          "type": "text",
+          "id": "ooAq8",
+          "name": "Case3Title",
+          "fill": "#000000",
+          "content": "欧式风格 | 180㎡",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "FT0eW",
+          "name": "Case4Img",
+          "fill": "#000000",
+          "width": 440,
+          "height": 350
+        },
+        {
+          "type": "text",
+          "id": "aesK8",
+          "name": "Case4Title",
+          "fill": "#000000",
+          "content": "新中式风格 | 160㎡",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "pHbau",
+          "name": "CaseCol3",
+          "width": 440,
+          "height": 600,
+          "layout": "vertical",
+          "gap": 20
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "CjKxU",
+          "name": "Case5Img",
+          "fill": "#000000",
+          "width": 440,
+          "height": 350
+        },
+        {
+          "type": "text",
+          "id": "lz5Cw",
+          "name": "Case5Title",
+          "fill": "#000000",
+          "content": "美式风格 | 220㎡",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "ojfIH",
+          "name": "Case6Img",
+          "fill": "#000000",
+          "width": 440,
+          "height": 230
+        },
+        {
+          "type": "text",
+          "id": "ZDfIe",
+          "name": "Case6Title",
+          "fill": "#000000",
+          "content": "北欧风格 | 120㎡",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "zb2Nq",
+      "x": 0,
+      "y": 0,
+      "name": "News",
+      "width": 1440,
+      "height": 4000,
+      "children": [
+        {
+          "type": "frame",
+          "id": "f8WvV",
+          "name": "NewsHero",
+          "width": 1440,
+          "height": 450,
+          "layout": "vertical",
+          "gap": 20,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "id": "Z4sHV",
+          "name": "NewsHeroBg",
+          "fill": "#000000",
+          "width": "fill_container",
+          "height": "fill_container"
+        },
+        {
+          "type": "text",
+          "id": "78kbm",
+          "name": "NewsTitle",
+          "fill": "#000000",
+          "content": "新闻动态",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 48,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "CplvB",
+          "name": "NewsSubtitle",
+          "fill": "#000000",
+          "content": "NEWS & UPDATES",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "L1Bk5",
+          "name": "NewsGrid",
+          "width": 1440,
+          "height": 600,
+          "gap": 30
+        },
+        {
+          "type": "frame",
+          "id": "xjfaC",
+          "name": "NewsFeatured",
+          "width": 600,
+          "height": 500,
+          "layout": "vertical",
+          "gap": 16
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "pxpaj",
+          "name": "NewsFeaturedImg",
+          "fill": "#000000",
+          "width": 600,
+          "height": 320
+        },
+        {
+          "type": "text",
+          "id": "ZuJa7",
+          "name": "NewsFeaturedTag",
+          "fill": "#000000",
+          "content": "企业新闻",
+          "fontFamily": "Inter",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "RoXZN",
+          "name": "NewsFeaturedTitle",
+          "fill": "#000000",
+          "content": "安嘉居全屋定制旗舰店盛大开业",
+          "fontFamily": "Inter",
+          "fontSize": 20,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "SG6uD",
+          "name": "NewsFeaturedDate",
+          "fill": "#000000",
+          "content": "2024年12月15日",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "XjN4v",
+          "name": "NewsFeaturedDesc",
+          "fill": "#000000",
+          "content": "12月15日，安嘉居全屋定制旗舰店在佛山南海区盛大开业，标志着品牌升级迈入新阶段。",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "HQyZj",
+          "name": "NewsList",
+          "width": 540,
+          "height": 500,
+          "layout": "vertical",
+          "gap": 20
+        },
+        {
+          "type": "frame",
+          "id": "PzBgp",
+          "name": "NewsItem1",
+          "width": 540,
+          "height": 100,
+          "gap": 20
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "IOM4b",
+          "name": "News1Img",
+          "fill": "#000000",
+          "width": 100,
+          "height": 80
+        },
+        {
+          "type": "frame",
+          "id": "AQobw",
+          "name": "News1Content",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 6
+        },
+        {
+          "type": "text",
+          "id": "lVBd0",
+          "name": "News1Title",
+          "fill": "#000000",
+          "content": "安嘉居荣获\"年度最具影响力品牌\"",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "500"
+        },
+        {
+          "type": "text",
+          "id": "lZDCt",
+          "name": "News1Date",
+          "fill": "#000000",
+          "content": "2024年12月10日",
+          "fontFamily": "Inter",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "z8uH1",
+          "name": "NewsItem2",
+          "width": 540,
+          "height": 100,
+          "gap": 20
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "g6Ama",
+          "name": "News2Img",
+          "fill": "#000000",
+          "width": 100,
+          "height": 80
+        },
+        {
+          "type": "frame",
+          "id": "gV5wt",
+          "name": "News2Content",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 6
+        },
+        {
+          "type": "text",
+          "id": "rzdAo",
+          "name": "News2Title",
+          "fill": "#000000",
+          "content": "环保材料知识讲座圆满结束",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "500"
+        },
+        {
+          "type": "text",
+          "id": "njpfw",
+          "name": "News2Date",
+          "fill": "#000000",
+          "content": "2024年12月5日",
+          "fontFamily": "Inter",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "euIEe",
+          "name": "NewsItem3",
+          "width": 540,
+          "height": 100,
+          "gap": 20
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "r6rVA",
+          "name": "News3Img",
+          "fill": "#000000",
+          "width": 100,
+          "height": 80
+        },
+        {
+          "type": "frame",
+          "id": "49idk",
+          "name": "News3Content",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 6
+        },
+        {
+          "type": "text",
+          "id": "XM3UU",
+          "name": "News3Title",
+          "fill": "#000000",
+          "content": "冬季家居保养小技巧分享",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "500"
+        },
+        {
+          "type": "text",
+          "id": "qnwOs",
+          "name": "News3Date",
+          "fill": "#000000",
+          "content": "2024年11月28日",
+          "fontFamily": "Inter",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "pQEoM",
+      "x": 0,
+      "y": 0,
+      "name": "Contact",
+      "width": 1440,
+      "height": 4000,
+      "children": [
+        {
+          "type": "frame",
+          "id": "sZRhE",
+          "name": "ContactHero",
+          "width": 1440,
+          "height": 450,
+          "layout": "vertical",
+          "gap": 20,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "id": "BaUff",
+          "name": "ContactHeroBg",
+          "fill": "#000000",
+          "width": "fill_container",
+          "height": "fill_container"
+        },
+        {
+          "type": "text",
+          "id": "uTd87",
+          "name": "ContactTitle",
+          "fill": "#000000",
+          "content": "联系我们",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 48,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "AwJJi",
+          "name": "ContactSubtitle",
+          "fill": "#000000",
+          "content": "CONTACT US",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "8Q6xv",
+          "name": "ContactInfo",
+          "width": 1440,
+          "height": 500,
+          "gap": 60,
+          "padding": [
+            60,
+            80
+          ],
+          "justifyContent": "center"
+        },
+        {
+          "type": "frame",
+          "id": "0ATRW",
+          "name": "ContactLeft",
+          "width": 500,
+          "height": 400,
+          "layout": "vertical",
+          "gap": 30
+        },
+        {
+          "type": "text",
+          "id": "uUxz2",
+          "name": "InfoTitle",
+          "fill": "#000000",
+          "content": "联系方式 CONTACT INFO",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "TIISj",
+          "name": "InfoItem1",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 16
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 20,
+          "id": "mjSTh",
+          "name": "Info1Icon",
+          "fill": "#000000",
+          "width": 40,
+          "height": 40
+        },
+        {
+          "type": "text",
+          "id": "sO8iu",
+          "name": "Info1Label",
+          "fill": "#000000",
+          "content": "地址:",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "40int",
+          "name": "Info1Value",
+          "fill": "#000000",
+          "content": "广东省佛山市南海区狮山镇家具工业园",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "MG5mV",
+          "name": "InfoItem2",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 16
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 20,
+          "id": "CejiF",
+          "name": "Info2Icon",
+          "fill": "#000000",
+          "width": 40,
+          "height": 40
+        },
+        {
+          "type": "text",
+          "id": "fzDPP",
+          "name": "Info2Label",
+          "fill": "#000000",
+          "content": "电话:",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "xwRIe",
+          "name": "Info2Value",
+          "fill": "#000000",
+          "content": "400-888-8888",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "MtV5b",
+          "name": "InfoItem3",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 16
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 20,
+          "id": "BfxFa",
+          "name": "Info3Icon",
+          "fill": "#000000",
+          "width": 40,
+          "height": 40
+        },
+        {
+          "type": "text",
+          "id": "UifhB",
+          "name": "Info3Label",
+          "fill": "#000000",
+          "content": "邮箱:",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "FkRv0",
+          "name": "Info3Value",
+          "fill": "#000000",
+          "content": "info@anjiaju.com",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "p1n9r",
+          "name": "InfoItem4",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 16
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 20,
+          "id": "opwsE",
+          "name": "Info4Icon",
+          "fill": "#000000",
+          "width": 40,
+          "height": 40
+        },
+        {
+          "type": "text",
+          "id": "xKb6f",
+          "name": "Info4Label",
+          "fill": "#000000",
+          "content": "网址:",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "IX42x",
+          "name": "Info4Value",
+          "fill": "#000000",
+          "content": "www.anjiaju.com",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "gSSF9",
+          "name": "MapPlaceholder",
+          "fill": "#000000",
+          "width": 500,
+          "height": 300
+        },
+        {
+          "type": "frame",
+          "id": "J21e3",
+          "name": "ContactForm",
+          "width": 1440,
+          "height": 400,
+          "fill": "#000000",
+          "layout": "vertical",
+          "gap": 30,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "jcJjh",
+          "name": "FormTitle",
+          "fill": "#000000",
+          "content": "在线留言 ONLINE INQUIRY",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "xPz0f",
+          "name": "FormFields",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 30
+        },
+        {
+          "type": "frame",
+          "id": "qVVqO",
+          "name": "FormLeft",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 20
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "VnjEu",
+          "name": "NameField",
+          "fill": "#FFFFFF",
+          "width": 280,
+          "height": 50,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#000000"
+          }
+        },
+        {
+          "type": "text",
+          "id": "P6wCF",
+          "name": "NamePlaceholder",
+          "fill": "#000000",
+          "content": "您的姓名 Name",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "rv65T",
+          "name": "PhoneField",
+          "fill": "#FFFFFF",
+          "width": 280,
+          "height": 50,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#000000"
+          }
+        },
+        {
+          "type": "text",
+          "id": "UoxH5",
+          "name": "PhonePlaceholder",
+          "fill": "#000000",
+          "content": "联系电话 Phone",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "dyyI5",
+          "name": "FormRight",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 20
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "MAh09",
+          "name": "MessageField",
+          "fill": "#FFFFFF",
+          "width": 480,
+          "height": 120,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#000000"
+          }
+        },
+        {
+          "type": "text",
+          "id": "jBqh9",
+          "name": "MessagePlaceholder",
+          "fill": "#000000",
+          "content": "请输入您的留言... Please leave your message...",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "fQJ5p",
+          "name": "SubmitBtn",
+          "fill": "#000000",
+          "width": 180,
+          "height": 50
+        },
+        {
+          "type": "text",
+          "id": "WEsDK",
+          "name": "SubmitText",
+          "fill": "#FFFFFF",
+          "content": "提交留言 SUBMIT",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Rihzo",
+      "x": 0,
+      "y": 0,
+      "name": "Components",
+      "width": 800,
+      "height": 2000,
+      "children": [
+        {
+          "type": "frame",
+          "id": "dvfsx",
+          "name": "Navigation",
+          "reusable": true,
+          "width": "fill_container",
+          "height": 80,
+          "fill": "#FFFFFF",
+          "padding": [
+            0,
+            40
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "Bbu3A",
+          "name": "Logo",
+          "fill": "#000000",
+          "content": "安嘉居 ANJIAJU",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "xh8AG",
+          "name": "NavLinks",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 40
+        },
+        {
+          "type": "text",
+          "id": "vv9lK",
+          "name": "NavLink1",
+          "fill": "#000000",
+          "content": "首页 HOME",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "sQkMz",
+          "name": "NavLink2",
+          "fill": "#000000",
+          "content": "关于我们 ABOUT",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "GIqye",
+          "name": "NavLink3",
+          "fill": "#000000",
+          "content": "全屋定制 CUSTOMIZATION",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "dLwSr",
+          "name": "NavLink4",
+          "fill": "#000000",
+          "content": "案例展示 CASES",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "cQ35Z",
+          "name": "NavLink5",
+          "fill": "#000000",
+          "content": "新闻动态 NEWS",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "n48Ws",
+          "name": "NavLink6",
+          "fill": "#000000",
+          "content": "联系我们 CONTACT",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "TBQGw",
+          "name": "LanguageToggle",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 8
+        },
+        {
+          "type": "text",
+          "id": "eDnIb",
+          "name": "LangCN",
+          "fill": "#000000",
+          "content": "中文",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "NdDMT",
+          "name": "Sep",
+          "fill": "#000000",
+          "content": "|",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "fQSAS",
+          "name": "LangEN",
+          "fill": "#000000",
+          "content": "EN",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "321iH",
+          "name": "MenuIcon",
+          "width": 28,
+          "height": 22,
+          "layout": "none"
+        },
+        {
+          "type": "line",
+          "id": "TOFB0",
+          "name": "MenuLine1",
+          "width": 28,
+          "height": 0,
+          "stroke": {
+            "align": "center",
+            "thickness": 2,
+            "cap": "round",
+            "fill": "#000000"
+          }
+        },
+        {
+          "type": "line",
+          "id": "SZa9F",
+          "name": "MenuLine2",
+          "width": 28,
+          "height": 0,
+          "stroke": {
+            "align": "center",
+            "thickness": 2,
+            "cap": "round",
+            "fill": "#000000"
+          }
+        },
+        {
+          "type": "line",
+          "id": "Ap3wQ",
+          "name": "MenuLine3",
+          "width": 28,
+          "height": 0,
+          "stroke": {
+            "align": "center",
+            "thickness": 2,
+            "cap": "round",
+            "fill": "#000000"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "sH1v3",
+          "name": "Footer",
+          "reusable": true,
+          "width": "fill_container",
+          "height": "fit_content(0)",
+          "layout": "vertical"
+        },
+        {
+          "type": "rectangle",
+          "id": "Nl0XW",
+          "name": "FooterBg",
+          "fill": "#000000",
+          "width": "fill_container",
+          "height": 400
+        },
+        {
+          "type": "frame",
+          "id": "GhM9z",
+          "name": "FooterContent",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 80,
+          "padding": [
+            60,
+            80
+          ],
+          "justifyContent": "space_between"
+        },
+        {
+          "type": "frame",
+          "id": "2ZdKI",
+          "name": "FooterCol1",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 24
+        },
+        {
+          "type": "text",
+          "id": "OqFw3",
+          "name": "FooterLogo",
+          "fill": "#FFFFFF",
+          "content": "安嘉居 ANJIAJU",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "WAVC7",
+          "name": "FooterSlogan",
+          "fill": "#CCCCCC",
+          "content": "芯无醛·材健康·佛山源头工厂高端全屋定制",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "LM9Zh",
+          "name": "FooterDesc",
+          "fill": "#AAAAAA",
+          "textGrowth": "fixed-width",
+          "width": 280,
+          "content": "专注高端家居定制，为您打造健康舒适的家居环境",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "f0Ogj",
+          "name": "FooterCol2",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 20
+        },
+        {
+          "type": "text",
+          "id": "NFh3R",
+          "name": "FooterTitle2",
+          "fill": "#FFFFFF",
+          "content": "快速链接",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "GT8yH",
+          "name": "FooterLink2-1",
+          "fill": "#BBBBBB",
+          "content": "关于我们",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "9p4Zo",
+          "name": "FooterLink2-2",
+          "fill": "#BBBBBB",
+          "content": "全屋定制",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "fqQ0y",
+          "name": "FooterLink2-3",
+          "fill": "#BBBBBB",
+          "content": "案例展示",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "BkNo0",
+          "name": "FooterLink2-4",
+          "fill": "#BBBBBB",
+          "content": "新闻动态",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "PIzem",
+          "name": "FooterCol3",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "layout": "vertical",
+          "gap": 20
+        },
+        {
+          "type": "text",
+          "id": "EIG5M",
+          "name": "FooterTitle3",
+          "fill": "#FFFFFF",
+          "content": "联系方式",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "nYKat",
+          "name": "FooterContact1",
+          "fill": "#BBBBBB",
+          "content": "电话：400-888-8888",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "Ibe8m",
+          "name": "FooterContact2",
+          "fill": "#BBBBBB",
+          "content": "邮箱：info@anjiaju.com",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "p6Ucf",
+          "name": "FooterContact3",
+          "fill": "#BBBBBB",
+          "content": "地址：广东省佛山市南海区",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "GGyqW",
+          "name": "FooterBottom",
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 20,
+          "padding": [
+            20,
+            80
+          ],
+          "justifyContent": "center"
+        },
+        {
+          "type": "text",
+          "id": "g9W72",
+          "name": "Copyright",
+          "fill": "#888888",
+          "content": "© 2024 佛山市安嘉居家具有限公司 版权所有",
+          "fontFamily": "Inter",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "VS7q2",
+          "name": "Button",
+          "reusable": true,
+          "width": "fit_content(0)",
+          "height": "fit_content(0)",
+          "gap": 10,
+          "padding": [
+            16,
+            32
+          ],
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "Tzmtv",
+          "name": "BtnText",
+          "fill": "#FFFFFF",
+          "content": "了解更多 MORE",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "500"
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 4,
+          "id": "VEx88",
+          "name": "BtnBg",
+          "fill": "#000000",
+          "width": "fill_container",
+          "height": "fill_container"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "UPgLl",
+      "x": 0,
+      "y": 6020,
+      "name": "ResponsiveDesign",
+      "width": 1440,
+      "height": 3000,
+      "layout": "vertical"
+    },
+    {
+      "type": "frame",
+      "id": "Jvqdy",
+      "x": 0,
+      "y": 0,
+      "name": "TabletView",
+      "width": 768,
+      "height": 4000,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "text",
+          "id": "RqUvW",
+          "name": "TabletLabel",
+          "fill": "#000000",
+          "content": "平板适配 TABLET (768px)",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "QGGnH",
+          "name": "TabletNav",
+          "width": 768,
+          "height": 70,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "id": "W7Dlw",
+          "name": "TabletLogo",
+          "fill": "#000000",
+          "content": "安嘉居",
+          "fontFamily": "Inter",
+          "fontSize": 22,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "fm6QK",
+          "name": "TabletHero",
+          "width": 768,
+          "height": 400,
+          "layout": "vertical",
+          "gap": 16,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "id": "aYaZL",
+          "name": "TabletHeroBg",
+          "fill": "#000000",
+          "width": "fill_container",
+          "height": "fill_container"
+        },
+        {
+          "type": "text",
+          "id": "YPlcI",
+          "name": "TabletHeroTitle",
+          "fill": "#000000",
+          "content": "高端全屋定制",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 40,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "AYYOq",
+          "name": "TabletHeroSub",
+          "fill": "#000000",
+          "content": "芯无醛·材健康",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "KsDNQ",
+          "name": "TabletProducts",
+          "width": 768,
+          "height": 400,
+          "gap": 20
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "BPDcv",
+          "name": "TabletProd1",
+          "fill": "#000000",
+          "width": 220,
+          "height": 280
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "n5NPp",
+          "name": "TabletProd2",
+          "fill": "#000000",
+          "width": 220,
+          "height": 280
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 8,
+          "id": "6wvVR",
+          "name": "TabletProd3",
+          "fill": "#000000",
+          "width": 220,
+          "height": 280
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "yq8Vh",
+      "x": 788,
+      "y": 0,
+      "name": "MobileView",
+      "width": 375,
+      "height": 4000,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "text",
+          "id": "dL26o",
+          "name": "MobileLabel",
+          "fill": "#000000",
+          "content": "手机适配 MOBILE (375px)",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "8TyU7",
+          "name": "MobileNav",
+          "width": 375,
+          "height": 60,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "id": "zXgpb",
+          "name": "MobileLogo",
+          "fill": "#000000",
+          "content": "安嘉居",
+          "fontFamily": "Inter",
+          "fontSize": 20,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "De6XV",
+          "name": "MobileMenuIcon",
+          "width": 30,
+          "height": 24,
+          "layout": "vertical",
+          "gap": 5
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 1,
+          "id": "cgCgG",
+          "name": "MobileMenuLine1",
+          "fill": "#000000",
+          "width": 30,
+          "height": 3
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 1,
+          "id": "Hazes",
+          "name": "MobileMenuLine2",
+          "fill": "#000000",
+          "width": 30,
+          "height": 3
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 1,
+          "id": "8T1ZY",
+          "name": "MobileMenuLine3",
+          "fill": "#000000",
+          "width": 30,
+          "height": 3
+        },
+        {
+          "type": "frame",
+          "id": "WBWZE",
+          "name": "MobileHero",
+          "width": 375,
+          "height": 300,
+          "layout": "vertical",
+          "gap": 12,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "rectangle",
+          "id": "2IyX1",
+          "name": "MobileHeroBg",
+          "fill": "#000000",
+          "width": "fill_container",
+          "height": "fill_container"
+        },
+        {
+          "type": "text",
+          "id": "rPkGK",
+          "name": "MobileHeroTitle",
+          "fill": "#000000",
+          "content": "高端全屋定制",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "xG6FI",
+          "name": "MobileHeroSub",
+          "fill": "#000000",
+          "content": "芯无醛·材健康",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "qYwP0",
+          "name": "MobileProducts",
+          "width": 375,
+          "height": 300,
+          "gap": 12
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 6,
+          "id": "kQDTV",
+          "name": "MobileProd1",
+          "fill": "#000000",
+          "width": 110,
+          "height": 180
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 6,
+          "id": "d7GJB",
+          "name": "MobileProd2",
+          "fill": "#000000",
+          "width": 110,
+          "height": 180
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 6,
+          "id": "JIEyq",
+          "name": "MobileProd3",
+          "fill": "#000000",
+          "width": 110,
+          "height": 180
+        },
+        {
+          "type": "frame",
+          "id": "vvDQZ",
+          "name": "MobileLangSwitch",
+          "width": 375,
+          "height": 50,
+          "gap": 8,
+          "justifyContent": "center"
+        },
+        {
+          "type": "text",
+          "id": "1qo8A",
+          "name": "MobileLangCN",
+          "fill": "#000000",
+          "content": "中文 CN",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "GriJu",
+          "name": "MobileLangSep",
+          "fill": "#000000",
+          "content": "|",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "yWeOt",
+          "name": "MobileLangEN",
+          "fill": "#000000",
+          "content": "EN",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        }
+      ]
+    }
+  ]
+}
