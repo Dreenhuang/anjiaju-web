@@ -5,7 +5,7 @@
 const axios = require('axios');
 
 const supabaseUrl = 'https://iwjbfffykzkyzcmoniqy.supabase.co';
-const serviceRoleKey = 'YOUR_SUPABASE_SERVICE_ROLE_KEY_HERE';
+const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY || 'YOUR_SUPABASE_SERVICE_ROLE_KEY_HERE';
 
 const headers = {
   'apikey': serviceRoleKey,

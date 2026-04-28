@@ -1,7 +1,7 @@
 const axios = require('axios');
 
 const url = 'https://iwjbfffykzkyzcmoniqy.supabase.co';
-const key = 'YOUR_SUPABASE_SERVICE_ROLE_KEY_HERE';
+const key = process.env.SUPABASE_SERVICE_ROLE_KEY || 'YOUR_SUPABASE_SERVICE_ROLE_KEY_HERE';
 
 async function testConnection() {
   console.log('Testing Supabase connection with Service Role Key...');
